@@ -61,10 +61,10 @@ const CatsList = () => {
     return (
       <div key={cat.image_link}>
         <h2>Порода: {cat.name}</h2>
-        {/* <h2>Происхождение: {cat.origin}</h2>
+        <h2>Происхождение: {cat.origin}</h2>
         <h2>Минимальный вес: {Math.round(cat.min_weight / 2.2)} кг.</h2>
         <h2>Максимальный вес: {Math.round(cat.max_weight / 2.2)} кг.</h2>
-        <img src={cat.image_link} width="300" height="200"></img> */}
+        <img src={cat.image_link} width="300" height="200"></img>
       </div>
     )
   })}</div>
