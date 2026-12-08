@@ -1,15 +1,15 @@
-const AddTasks = (props) => {
+const AddTasks = ({newTask, setNewTask, addTask}) => {
   return (
     <div>
       <p>Укажите текст задачи:</p>
       <input
         type="text"
-        value={props.newTask}
+        value={newTask}
         onChange={(e) => {
-          props.setNewTask(e.target.value)
+          setNewTask(e.target.value)
         }}
       />
-      <button onClick={props.addTask}>Добавить</button>
+      <button onClick={addTask}>Добавить</button>
     </div>
   )
 }

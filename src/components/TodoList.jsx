@@ -12,11 +12,19 @@ const TodoList = () => {
   function addTask() {
     const task = { id: Date.now(), text: newTask }
     setToDo([...toDo, task])
+    setNewTask("")
+  }
+
+  function deleteTask(id){
+    const result = toDo.filter((el)=>{
+      return el.id != id
+    })
+    setToDo(result)
   }
 
   return (
     <>
-      <ListTasks toDo={toDo} />
+      <ListTasks toDo={toDo} deleteTask={deleteTask} />
       <AddTasks newTask={newTask} setNewTask={setNewTask} addTask={addTask} />
       <p >Количество задач: {toDo.length}</p>
     </>
