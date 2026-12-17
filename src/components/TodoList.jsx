@@ -22,9 +22,13 @@ const TodoList = () => {
     setToDo(result)
   }
 
+  function updateTask(){
+    console.log("test")
+  }
+
   return (
     <>
-      <ListTasks toDo={toDo} deleteTask={deleteTask} />
+      <ListTasks toDo={toDo} deleteTask={deleteTask} updateTask={updateTask} />
       <AddTasks newTask={newTask} setNewTask={setNewTask} addTask={addTask} />
       <p >Количество задач: {toDo.length}</p>
     </>
