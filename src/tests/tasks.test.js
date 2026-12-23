@@ -44,3 +44,12 @@ test("Удалить одну задачу", () => {
   fireEvent.click(btn)
   expect(screen.getByText("Количество задач: 4")).toBeInTheDocument()
 })
+
+test("Редактирование задачи", () => {
+  render(<App/>)
+  const task = screen.getByTestId("1")
+  // fireEvent.doubleClick(task)
+  // fireEvent.change(task, { target: { value: "Купить хлеб" } })
+  // fireEvent.keyPress(task)
+  console.log(task)
+})

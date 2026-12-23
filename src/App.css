@@ -3,6 +3,7 @@
     width: 400px;
     border: 1px solid gray;
     justify-content: space-between;
+    height: 100px;
 }
 .btn{
     background: none;

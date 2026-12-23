@@ -22,8 +22,16 @@ const TodoList = () => {
     setToDo(result)
   }
 
-  function updateTask(){
-    console.log("test")
+  function updateTask(id, newText){
+    const result = toDo.map((el)=>{
+      if(id === el.id){
+        return {
+          ...el, text: newText
+        }
+      }
+      else return el
+    })
+   setToDo(result)
   }
 
   return (
